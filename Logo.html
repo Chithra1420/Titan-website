@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>ZOHO Logo</title>
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: white;
+      font-family: Arial, sans-serif;
+    }
+
+    .logo {
+      position: relative;
+      width: 420px;
+      height: 160px;
+    }
+
+    .box {
+      position: absolute;
+      width: 100px;
+      height: 100px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-size: 50px;
+      font-weight: 900;
+      color: white;
+      border-radius: 6px;
+      box-shadow: 5px 6px 0 rgba(0,0,0,0.25);
+      transition: all 0.4s ease-in-out;
+    }
+    .z {
+      background: #e42527;
+      left: 0;
+      top: 20px;
+      transform: rotate(-12deg);
+      z-index: 4;
+    }
+
+    .o1 {
+      background: #00a650;
+      left: 90px;
+      top: 0;
+      transform: rotate(6deg);
+      z-index: 3;
+    }
+
+    .h {
+      background: #0066b3;
+      left: 180px;
+      top: 25px;
+      transform: rotate(-6deg);
+      z-index: 2;
+    }
+
+    .o2 {
+      background: #f4b400;
+      left: 270px;
+      top: 5px;
+      transform: rotate(10deg);
+      z-index: 1;
+    }
+    .logo:hover .box {
+      transform: rotate(0deg) scale(1.05);
+      background: white;
+    }
+
+    .logo:hover .z {
+      color: #e42527;
+      border: 6px solid #e42527;
+    }
+
+    .logo:hover .o1 {
+      color: #00a650;
+      border: 6px solid #00a650;
+    }
+
+    .logo:hover .h {
+      color: #0066b3;
+      border: 6px solid #0066b3;
+    }
+
+    .logo:hover .o2 {
+      color: #f4b400;
+      border: 6px solid #f4b400;
+    }
+
+  </style>
+</head>
+
+<body>
+
+  <div class="logo">
+    <div class="box z">Z</div>
+    <div class="box o1">O</div>
+    <div class="box h">H</div>
+    <div class="box o2">O</div>
+  </div>
+
+</body>
+</html>
